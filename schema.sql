@@ -1,0 +1,1 @@
+create table if not exists fines(id uuid primary key, team_id text, player_name text, type text, amount int, date date, note text, paid boolean, created_at timestamptz default now());
